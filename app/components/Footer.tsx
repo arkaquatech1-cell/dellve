@@ -1,5 +1,6 @@
 
 import Link from "next/link";
+import Image from "next/image";
 
 const quickLinks = [
   { name: "About Us", href: "/about" },
@@ -62,12 +63,16 @@ export default function Footer() {
         <div className="grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-12">
           {/* Brand */}
           <div className="lg:col-span-4">
-            <Link href="/" aria-label="DELLVE Home" className="inline-block">
-              <span className="text-4xl font-black tracking-[-0.07em] text-[#101828]">
-                DELL<span className="text-blue-600">VE</span>
-              </span>
-            </Link>
-
+          <Link href="/" aria-label="DELLVE Home" className="inline-block">
+  <Image
+    src="/logo.jpg"
+    alt="DELLVE Business Innovation"
+    width={200}
+    height={65}
+    priority
+    className="h-auto w-[170px] object-contain object-left"
+  />
+</Link>
             <p className="mt-6 max-w-sm text-sm leading-8 text-gray-600">
               Business Consulting | Product Innovation | Digital Growth.
               We help businesses build better products, strengthen

@@ -3,6 +3,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import Image from "next/image";
 
 const navLinks = [
   { label: "Home", href: "/" },
@@ -38,24 +39,23 @@ export default function Navbar() {
       <div className="mx-auto flex h-[82px] max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
 
         {/* Logo */}
-        <Link
-          href="/"
-          className="group flex items-center gap-2"
-          onClick={() => {
-            setMenuOpen(false);
-            setAutomationOpen(false);
-          }}
-        >
-          <span className="text-[29px] font-extrabold tracking-[-1.8px] text-[#101828]">
-            DELL<span className="text-[#1769FF]">VE</span>
-          </span>
-
-          <span className="hidden border-l border-gray-300 pl-3 text-[9px] font-semibold uppercase leading-[1.5] tracking-[1.5px] text-gray-500 sm:block">
-            Business
-            <br />
-            Innovation
-          </span>
-        </Link>
+       <Link
+  href="/"
+  className="group flex items-center gap-3"
+  onClick={() => {
+    setMenuOpen(false);
+    setAutomationOpen(false);
+  }}
+>
+  <Image
+    src="/logo.jpg"
+    alt="Dellve Business Innovation"
+    width={160}
+    height={50}
+    priority
+    className="h-auto w-[140px] object-contain"
+  />
+</Link>
 
         {/* Desktop Navigation */}
         <nav className="hidden items-center gap-5 xl:flex">
