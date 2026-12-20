@@ -172,6 +172,27 @@ export default function Footer() {
               +91 7799319555
             </a>
 
+{/* Email Address */}
+<a
+  href="mailto:dellvetech@gmail.com"
+  className="mt-4 flex items-center gap-3 text-sm font-semibold text-gray-700 transition hover:text-blue-600"
+>
+  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-blue-50 text-blue-600">
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.7"
+      className="h-5 w-5"
+      aria-hidden="true"
+    >
+      <rect x="3" y="5" width="18" height="14" rx="2" />
+      <path d="m3 7 9 6 9-6" />
+    </svg>
+  </span>
+  dellvetech@gmail.com
+</a>
+
             {/* Hyderabad */}
             <div className="mt-8">
               <h4 className="flex items-center gap-2 text-sm font-bold text-[#101828]">
