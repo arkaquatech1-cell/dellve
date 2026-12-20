@@ -29,6 +29,21 @@ export default function ContactForm({
     setSuccess(false);
 
     try {
+      // Generate submission time only when the form is submitted
+      const submissionTime = new Date().toLocaleString("en-IN", {
+        dateStyle: "medium",
+        timeStyle: "short",
+      });
+
+      const timeInput =
+        formRef.current.querySelector<HTMLInputElement>(
+          'input[name="time"]'
+        );
+
+      if (timeInput) {
+        timeInput.value = submissionTime;
+      }
+
       await emailjs.sendForm(
         process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID!,
         process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID!,
@@ -45,7 +60,6 @@ export default function ContactForm({
       );
 
       formRef.current.reset();
-
     } catch (error) {
       console.error("EmailJS Error:", error);
 
@@ -68,12 +82,7 @@ export default function ContactForm({
       className="space-y-6"
     >
       {/* Submission Time */}
-      <input
-        type="hidden"
-        name="time"
-        value={new Date().toLocaleString("en-IN")}
-        readOnly
-      />
+      <input type="hidden" name="time" defaultValue="" />
 
       {/* Name and Company */}
       <div className="grid gap-6 md:grid-cols-2">
