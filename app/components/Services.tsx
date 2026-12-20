@@ -72,7 +72,7 @@ const services = [
     description:
       "Build a strong brand, reach the right customers and create sustainable business and revenue opportunities.",
     image:
-      "https://images.unsplash.com/photo- digital-marketing?auto=format&fit=crop&w=1000&q=85",
+      "/business.png",
     alt: "Marketing and business growth planning",
     features: [
       "Brand strategy and identity",
