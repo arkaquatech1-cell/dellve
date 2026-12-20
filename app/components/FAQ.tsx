@@ -119,10 +119,10 @@ export default function FAQ() {
               </p>
 
               <a
-                href="tel:+919390627367"
+                href="tel:+91 7799319555"
                 className="mt-5 inline-flex text-sm font-semibold text-blue-600 hover:text-blue-700"
               >
-                +91 93906 27367
+              +91 7799319555
               </a>
 
               <div>

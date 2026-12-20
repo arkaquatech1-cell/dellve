@@ -600,7 +600,7 @@ export default function ConsultingPage() {
             Contact DELLVE <span className="ml-2" aria-hidden="true">↗</span>
           </Link>
           <a
-            href="tel:+919390627367"
+            href="tel:+91+91 7799319555"
             className="ml-4 mt-9 inline-flex rounded-xl border border-white/40 px-8 py-4 text-sm font-bold text-white transition hover:bg-white/10"
           >
             Call +91 93906 27367

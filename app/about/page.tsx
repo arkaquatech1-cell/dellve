@@ -463,10 +463,10 @@ export default function AboutPage() {
             </p>
 
             <a
-              href="tel:+919390627367"
+              href="tel:+91 7799319555"
               className="mt-2 inline-block text-xl font-extrabold text-[#1769FF] hover:underline"
             >
-              +91 93906 27367
+             +91 7799319555
             </a>
           </div>
         </div>

@@ -112,7 +112,7 @@ export default function ContactPage() {
 
             <div className="mt-9 flex flex-wrap gap-4">
               <a
-                href="tel:+919390627367"
+                href="tel:+91+91 7799319555"
                 className="rounded-xl bg-[#1769FF] px-7 py-4 font-semibold text-white shadow-lg shadow-blue-500/20 transition hover:-translate-y-1 hover:bg-blue-700"
               >
                 Call Our Team
@@ -130,10 +130,10 @@ export default function ContactPage() {
                 Call us directly
               </p>
               <a
-                href="tel:+919390627367"
+                href="tel:+91+91 7799319555"
                 className="mt-2 inline-block text-2xl font-bold text-[#1769FF]"
               >
-                +91 93906 27367
+                +91 7799319555
               </a>
             </div>
           </div>
@@ -168,7 +168,7 @@ export default function ContactPage() {
       <section className="px-6 py-20 md:px-10">
         <div className="mx-auto grid max-w-7xl gap-6 md:grid-cols-3">
           <a
-            href="tel:+919390627367"
+            href="tel:+91+91 7799319555"
             className="group rounded-2xl border border-slate-200 p-8 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-lg"
           >
             <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-50 text-2xl text-[#1769FF]">
@@ -177,7 +177,7 @@ export default function ContactPage() {
             <h2 className="mt-6 text-xl font-bold">Call Us</h2>
             <p className="mt-3 text-slate-600">Speak with our team</p>
             <p className="mt-4 font-bold text-[#1769FF]">
-              +91 93906 27367
+           +91 7799319555
             </p>
           </a>
 
@@ -243,10 +243,10 @@ export default function ContactPage() {
                 opportunity.
               </p>
               <a
-                href="tel:+919390627367"
+                href="tel:+91+91 7799319555"
                 className="mt-7 inline-block font-bold text-blue-300 hover:text-white"
               >
-                +91 93906 27367 →
+                +91 7799319555 →
               </a>
             </div>
           </div>
@@ -478,10 +478,10 @@ export default function ContactPage() {
             discuss your next opportunity.
           </p>
           <a
-            href="tel:+919390627367"
+            href="tel:+91+91 7799319555"
             className="mt-9 inline-flex rounded-xl bg-[#1769FF] px-8 py-4 font-bold text-white transition hover:-translate-y-1 hover:bg-blue-700"
           >
-            Call +91 93906 27367
+            Call +91 7799319555
           </a>
         </div>
       </section>
